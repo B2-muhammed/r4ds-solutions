@@ -42,3 +42,14 @@ selected_airlines <- flights |>
 
 head(selected_airlines)
 
+# Question 4 -------------------------------------
+# Find flights departing during summer
+# (July, August, and September).
+
+summer_flights <- flights |>
+  filter(month %in% c(7, 8, 9))
+
+# Display the first six observations.
+
+head(summer_flights)
+

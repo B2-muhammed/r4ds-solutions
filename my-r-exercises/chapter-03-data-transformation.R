@@ -30,3 +30,15 @@ houston_flights <- flights |>
 # Display the first six observations.
 
 head(houston_flights)
+
+# Question 3 -------------------------------------
+# Find flights operated by United, American,
+# or Delta Airlines.
+
+selected_airlines <- flights |>
+  filter(carrier %in% c("UA", "AA", "DL"))
+
+# Display the first six observations.
+
+head(selected_airlines)
+

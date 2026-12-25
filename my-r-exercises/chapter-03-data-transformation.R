@@ -53,3 +53,32 @@ summer_flights <- flights |>
 
 head(summer_flights)
 
+# Question 5 -------------------------------------
+# Find flights that arrived more than two hours
+# late but did not depart late.
+
+late_arrival_on_time_departure <- flights |>
+  filter(
+    arr_delay > 120,
+    dep_delay <= 0
+  )
+
+# Display the first six observations.
+
+head(late_arrival_on_time_departure)
+
+# Question 6 -------------------------------------
+# Find flights delayed by at least one hour
+# that made up more than 30 minutes in flight.
+
+recovered_time_flights <- flights |>
+  filter(
+    dep_delay >= 60,
+    dep_delay - arr_delay > 30
+  )
+
+# Display the first six observations.
+
+head(recovered_time_flights)
+
+

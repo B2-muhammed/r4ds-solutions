@@ -7,8 +7,10 @@
 library(tidyverse)
 library(nycflights13)
 
+
 # Exercise 3.2.5 ---------------------------------
-# Question 1:
+
+# Question 1 -------------------------------------
 # Find flights arriving at least two hours late.
 
 late_flights <- flights |>
@@ -17,3 +19,14 @@ late_flights <- flights |>
 # Display the first six observations.
 
 head(late_flights)
+
+
+# Question 2 -------------------------------------
+# Find flights that flew to Houston (IAH or HOU).
+
+houston_flights <- flights |>
+  filter(dest %in% c("IAH", "HOU"))
+
+# Display the first six observations.
+
+head(houston_flights)
